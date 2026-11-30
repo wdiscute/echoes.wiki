@@ -1,1 +1,1 @@
-Welcome to the echoes wiki!
+Timeless Echoes' wiki can be found at [https://cloudywd.dev/mods/timeless-echoes/](https://cloudywd.dev/mods/timeless-echoes/)
